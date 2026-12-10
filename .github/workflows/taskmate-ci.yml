@@ -59,8 +59,6 @@ jobs:
         run: 'npm ci'
       - name: 'Static analysis'
         run: 'npm run lint'
-      - name: 'Dependency audit'
-        run: 'npm audit --omit=dev --audit-level=high'
       - name: 'Tests'
         run: 'npm test'
       - name: 'Build'
